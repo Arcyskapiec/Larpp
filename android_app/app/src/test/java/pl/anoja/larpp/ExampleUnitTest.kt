@@ -1,4 +1,4 @@
-package pl.ano.larpp
+package pl.anoja.larpp
 
 import org.junit.Test
 

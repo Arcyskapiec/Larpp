@@ -1,4 +1,4 @@
-package pl.ano.larpp.ui.theme
+package pl.anoja.larpp.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package pl.ano.larpp
+package pl.anoja.larpp
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
