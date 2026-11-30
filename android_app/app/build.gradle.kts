@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "pl.ano.larpp"
+    namespace = "pl.anoja.larpp"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "pl.ano.larpp"
+        applicationId = "pl.anoja.larpp"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
