@@ -1,0 +1,65 @@
+name: Bug report
+description: Zgłoś błąd lub niespodziewane zachowanie
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Obszar
+      description: Zaznacz, którego obszaru dotyczy błąd (skip jeśli nie dotyczy)
+      options:
+        - label: Frontend
+        - label: Backend
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis
+      description: Przejrzysty i zwięzły opis błędu
+      placeholder: Leave a comment
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Kroki do odtworzenia błędu
+      placeholder: |
+        1. Go to '...'
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected-actual
+    attributes:
+      label: Oczekiwane vs obecne zachowanie
+      description: Co oczekujesz żeby się wydarzyło i co dzieję się zamiast tego?
+      placeholder: Leave a comment
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priorytet
+      description: Wybierz priorytet
+      options:
+        - Na JUŻ!!!
+        - Pilne (podaj termin)
+        - Do zrobienia (podaj termin)
+        - Pomysł na przyszłość
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: Termin
+      description: Wpisz sugerowany termin
+      placeholder: np. 2026-12-20
+    validations:
+      required: false
