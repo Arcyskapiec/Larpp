@@ -1,5 +1,5 @@
 name: Feature request
-description: Propose a new feature or enhancement
+description: Zaproponuj nową funkcjonalność lub poprawkę
 title: "[FEATURE] "
 labels: ["enhancement"]
 body:
@@ -7,18 +7,16 @@ body:
     id: scope
     attributes:
       label: Obszar
-      description: Zaznacz, którego obszaru dotyczy zgłoszenie.
+      description: Zaznacz, którego obszaru dotyczy zgłoszenie (skip jeśli nie dotyczy)
       options:
         - label: Frontend
         - label: Backend
-    validations:
-      required: false
 
   - type: textarea
     id: description
     attributes:
       label: Opis
-      description: Opisz co chcesz aby zostało dodane/zmienione.
+      description: Opisz co chcesz aby zostało dodane/zmienione
       placeholder: Leave a comment
     validations:
       required: true
@@ -36,7 +34,7 @@ body:
     id: priority
     attributes:
       label: Priorytet
-      description: Wybierz priorytet realizacji zgłoszenia.
+      description: Wybierz priorytet realizacji zgłoszenia
       options:
         - Na JUŻ!!!
         - Pilne (podaj termin)
@@ -49,7 +47,7 @@ body:
     id: deadline
     attributes:
       label: Termin
-      description: Wpisz sugerowany termin.
+      description: Wpisz sugerowany termin
       placeholder: np. 2026-06-07
     validations:
       required: false
