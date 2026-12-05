@@ -1,0 +1,53 @@
+name: Documentation
+description: Suggest new documentation, updates, or fixes to existing docs
+title: "[DOCS] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Opis
+      description: Opisz co ma być dodane/zmienione/wyjaśnione.
+      placeholder: Leave a comment
+    validations:
+      required: true
+
+  - type: input
+    id: doc-location
+    attributes:
+      label: Deocelowy plik/sekcja
+      description: Link lub ścieżka do pliku/sekcji którr wymagają zmian
+      placeholder: np. README.md lub .github/ISUUE_TEMPLATE/documentation.yml
+    validations:
+      required: false
+
+  - type: textarea
+    id: proposed-changes
+    attributes:
+      label: Proponowane zmiany lub notatki
+      description: Przykłady, pomysły dotyczące struktur lub fragmenty robocze, których dodanie sugerujesz
+      placeholder: Leave a comment
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priorytet
+      description: Wybierz priorytet realizacji zgłoszenia
+      options:
+        - Na JUŻ!!!
+        - Pilne (podaj termin)
+        - Do zrobienia (podaj termin)
+        - Pomysł na przyszłość
+    validations:
+      required: true
+
+  - type: input
+    id: deadline
+    attributes:
+      label: Termin
+      description: Wpisz sugerowany termin
+      placeholder: np. 2026-06-07
+    validations:
+      required: false
