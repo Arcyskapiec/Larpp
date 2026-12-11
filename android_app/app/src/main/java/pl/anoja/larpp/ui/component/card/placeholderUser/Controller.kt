@@ -6,9 +6,9 @@ class Controller(
     val id: Int
         get() = model.user.id
 
-    val email: String
+    val email: String?
         get() = model.user.email
 
-    val username: String
+    val username: String?
         get() = model.user.username
 }
