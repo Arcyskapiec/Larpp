@@ -1,4 +1,4 @@
-package pl.anoja.larpp.ui.global.databaseRecord
+package pl.anoja.larpp.ui.global.database.record
 
 class User(
     val id: Int,
@@ -6,7 +6,7 @@ class User(
     val username: String? = null,
 ) {}
 
-fun fetchUser(id: Int): User {
+fun getUser(id: Int): User {
     //PLACEHOLDER
     return User(
         id = 0,

@@ -1,4 +1,4 @@
-package pl.anoja.larpp.ui.global.databaseRecord
+package pl.anoja.larpp.ui.global.database.record
 
 import java.util.Calendar
 
