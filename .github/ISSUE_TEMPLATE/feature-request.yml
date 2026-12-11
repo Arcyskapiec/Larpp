@@ -10,7 +10,8 @@ body:
       description: Zaznacz, którego obszaru dotyczy zgłoszenie (skip jeśli nie dotyczy)
       options:
         - label: Frontend
-        - label: Backend
+        - label: Backend 
+        - label: GitHub
 
   - type: textarea
     id: description
