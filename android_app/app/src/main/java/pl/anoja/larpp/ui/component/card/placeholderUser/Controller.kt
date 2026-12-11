@@ -4,11 +4,11 @@ class Controller(
     private val model: Model
 ) {
     val id: Int
-        get() = model.user.id
+        get() = model.id
 
-    val email: String?
-        get() = model.user.email
+    val email: String
+        get() = model.email
 
-    val username: String?
-        get() = model.user.username
+    val username: String
+        get() = model.username
 }
