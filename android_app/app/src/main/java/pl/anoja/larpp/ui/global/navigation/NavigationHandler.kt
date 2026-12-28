@@ -44,8 +44,12 @@ fun AppNavigation(){
     ) {
         NavHost(
             navController = nav_controller,
-            startDestination = "placeholder1"
+            startDestination = "home"
         ){
+            composable("home"){
+                BottomNavigationView()
+            }
+
             composable("placeholder1"){
                 Placeholder1Screen()
             }
