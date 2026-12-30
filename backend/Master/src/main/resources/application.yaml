@@ -1,0 +1,8 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - com.anoja.SerializationKt.configureSerialization
+      - com.anoja.RoutingKt.configureRouting
+  development: true

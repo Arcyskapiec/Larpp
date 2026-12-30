@@ -1,0 +1,28 @@
+#!/bin/bash
+
+set -e
+
+ROOT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+echo "Starting Master..."
+(
+    cd "$ROOT_DIR/Master"
+    ./gradlew run
+) &
+
+PID1=$!
+
+echo "Starting Slave/UserMS..."
+(
+    cd "$ROOT_DIR/Slave/UserMS"
+    ./gradlew run
+) &
+
+PID2=$!
+
+echo "Both projects are starting."
+
+wait $PID1 $PID2
+
+
+
