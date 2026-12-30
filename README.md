@@ -13,6 +13,8 @@ zebranie informacji larpowych w jednym miejscu oraz ujednolicenie kanałów komu
 
 ## sposób uruchamiania
 ### uruchamianie aplikacji mobilnej
+> [!WARNING] 
+> Podłączenie applikacji mobilnej do backend-u jest zakomentowane w ./ui/component/card/placeholderUser/, obecnie kombinujemy z request-ami z applikacji
 1. Włączyć developer mode na android telefonie (najlepiej wyszukać w internecie)
 2. W developer mode włączyć możliwość debagowania przez USB 
 3. Otworzyć projekt  za pomocą android studio w folderze ./Larpp/android_app
