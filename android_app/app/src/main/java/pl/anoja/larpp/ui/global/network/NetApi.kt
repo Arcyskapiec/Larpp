@@ -8,7 +8,6 @@ import io.ktor.http.ContentType
 import io.ktor.http.contentType
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement
-import pl.anoja.larpp.ui.component.card.placeholderUser.User
 import pl.anoja.larpp.ui.global.network.NetworkModule.base_url
 import pl.anoja.larpp.ui.global.network.NetworkModule.net_client
 

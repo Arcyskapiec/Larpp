@@ -16,21 +16,14 @@ import pl.anoja.larpp.ui.global.network.NetComunication
 
 //TODO: ROOM
 
-@Serializable
-data class User(
-    val id: Int,
-    val email: String = "email",
-    val username: String = "username",
-)
-
 
 
 class Model{
 
     private val scope = CoroutineScope(Dispatchers.IO)
 
-    private var user by getUserById(0)//WARTOŚĆ ID TO PLACEHOLDER
-    /*
+    //private var user by getUserById(0)//WARTOŚĆ ID TO PLACEHOLDER
+
     private var user by mutableStateOf(User(0, "", ""))
 
     init {
@@ -51,7 +44,7 @@ class Model{
             }
         }
     }
-     */
+
 
     val id: Int
         get() = user.id

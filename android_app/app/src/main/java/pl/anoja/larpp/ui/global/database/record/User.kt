@@ -1,13 +1,15 @@
 package pl.anoja.larpp.ui.global.database.record
 
 import androidx.compose.runtime.*
+import kotlinx.serialization.Serializable
 import pl.anoja.larpp.ui.global.database.request.*
 
+@Serializable
 class User(
-    val id: Int,
+    override val id: Int,
     val email: String = "email",
     val username: String = "username",
-) {}
+) : Record() {}
 
 //lista zapytań
 private enum class UserQuery(val id: Int){
